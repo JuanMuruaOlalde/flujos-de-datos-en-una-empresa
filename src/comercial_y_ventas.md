@@ -9,7 +9,7 @@
 El núcleo común (código, razón social, identificación fiscal) está en los [Datos maestros](./datos_maestros.md#clientes). 
 
 Aquí se mantiene la parte comercial:
-- Información comercial. Comercial asignado. Categorías de cliente. Lista de precios y descuentos aplicables. Idioma.
+- Comercial asignado. Categorías de cliente. Lista de precios y descuentos aplicables. Idioma.
 
 El resto de la información del cliente la mantienen otros departamentos:
 - Información fiscal y financiera, en [Administración general, Contabilidad y Finanzas](./administracion.md#cliente).

@@ -9,7 +9,7 @@
 El núcleo común (código, razón social, identificación fiscal) está en los [Datos maestros](./datos_maestros.md#clientes).
 
 Aquí se mantiene la parte logística:
-- Información logística. Puntos de entrega. Horarios de recepción. Exigencias de embalaje y de etiquetado. Transportista habitual.
+- Puntos de entrega. Horarios de recepción. Exigencias de embalaje y de etiquetado. Transportista habitual.
 
 El resto de la información del cliente la mantienen otros departamentos:
 - Información comercial, en [Comercial y Ventas](./comercial_y_ventas.md#cliente).

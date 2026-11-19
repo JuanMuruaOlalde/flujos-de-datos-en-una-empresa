@@ -9,7 +9,7 @@
 El núcleo común (código, razón social, identificación fiscal) está en los [Datos maestros](./datos_maestros.md#proveedores).
 
 Aquí se mantiene la parte de compras:
-- Información de compras. Comprador asignado. Categorías de proveedor. Condiciones de compra. Idioma.
+- Comprador asignado. Categorías de proveedor. Condiciones de compra. Idioma.
 
 El resto de la información del proveedor la mantienen otros departamentos:
 - Información fiscal y financiera, en [Administración general, Contabilidad y Finanzas](./administracion.md#proveedor).

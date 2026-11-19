@@ -76,7 +76,7 @@ Lo consultan [Dirección](./direccion.md) y [Administración general, Contabilid
 El núcleo común (código, razón social, identificación fiscal) está en los [Datos maestros](./datos_maestros.md#proveedores).
 
 Aquí se mantiene la parte de calidad:
-- Información de calidad. Estado de homologación. Certificaciones. Evaluación periódica (calidad, puntualidad, servicio).
+- Estado de homologación. Certificaciones. Evaluación periódica (calidad, puntualidad, servicio).
 
 El resto de la información del proveedor la mantienen otros departamentos:
 - Información de compras, en [Compras](./compras.md#proveedor).

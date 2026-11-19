@@ -9,8 +9,8 @@
 El núcleo común (código, razón social, identificación fiscal) está en los [Datos maestros](./datos_maestros.md#clientes).
 
 Aquí se mantienen la parte fiscal y la financiera:
-- Información fiscal. Dirección fiscal. Régimen de impuestos.
-- Información financiera. Formas de pago. Límite de crédito (riesgo).
+- Dirección fiscal. Régimen de impuestos.
+- Formas de pago. Límite de crédito (riesgo).
 
 El resto de la información del cliente la mantienen otros departamentos:
 - Información comercial, en [Comercial y Ventas](./comercial_y_ventas.md#cliente).
@@ -21,8 +21,8 @@ El resto de la información del cliente la mantienen otros departamentos:
 El núcleo común (código, razón social, identificación fiscal) está en los [Datos maestros](./datos_maestros.md#proveedores).
 
 Aquí se mantienen la parte fiscal y la financiera:
-- Información fiscal. Dirección fiscal. Régimen de impuestos.
-- Información financiera. Formas de pago. Cuenta bancaria.
+- Dirección fiscal. Régimen de impuestos.
+- Formas de pago. Cuenta bancaria.
 
 El resto de la información del proveedor la mantienen otros departamentos:
 - Información de compras, en [Compras](./compras.md#proveedor).

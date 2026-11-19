@@ -25,7 +25,7 @@ Al aprobarse un artículo nuevo, se da de alta en los [Datos maestros](./datos_m
 #### Lista de materiales (BOM)
 - Componentes de cada producto. Cantidades. Versión. Fechas de validez.
 
-También llamada BOM (*bill of materials*).
+También llamada BOM (*Bill Of Materials*).
 
 De un mismo producto suele haber varias variantes:
 - la lista de diseño,
