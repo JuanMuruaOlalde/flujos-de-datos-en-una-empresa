@@ -103,15 +103,16 @@ Para hacer ver su valor:
 
 | Sistema | Dominio | Muestra de algunos datos que maneja |
 |---|---|---|
-| ERP | Económico-administrativo | Pedidos, órdenes, movimientos de stock, costes, facturación |
-| CRM | Comercial | Oportunidades, ofertas, motivos de pérdida |
-| MES / MOM | Ejecución de producción | Declaraciones de producción, paradas, scrap, tiempos |
-| PLM / PDM | Ingeniería | BOM, rutas, revisiones, ECO |
-| WMS | Almacén | Ubicaciones, movimientos, inventarios |
-| GMAO / CMMS | Mantenimiento | Órdenes, averías, preventivos, repuestos |
-| SCADA / Historian | Procesos productivos | Señales de sensor, estados de máquina |
-| LIMS | Calidad | Ensayos, resultados, certificados |
-| EDI / portales cliente | Cadena de suministro | Previsiones, llamadas, ASN |
+| ERP | Económico-administrativo | pedidos, órdenes, movimientos de stock, costes, facturación,... |
+| CRM | Comercial | oportunidades, ofertas, motivos de pérdida,... |
+| MES / MOM | Ejecución de producción | declaraciones de producción, paradas, scrap, tiempos,... |
+| PLM / PDM | Ingeniería | BOMs, rutas de fabricación, revisiones, ECOs,... |
+| WMS | Almacén | ubicaciones, movimientos, inventarios,... |
+| GMAO / CMMS | Mantenimiento | órdenes, averías, preventivos, repuestos,... |
+| SCADA / Historian | Procesos productivos | señales de sensor, estados de máquina,... |
+| LIMS | Calidad | ensayos, resultados, certificados,... |
+| EDI / portales cliente / extranets | Cadena de suministro | previsiones, comunicaciones, ASNs,... |
+| etc.|||
 
 Acrónimos:
 - ERP (Enterprise Resource Planning)
@@ -120,6 +121,8 @@ Acrónimos:
 - MOM (Manufacturing Operations Management)
 - PLM (Product Lifecycle Management)
 - PDM (Product Data Management)
+- BOM (Bill Of Materials)
+- ECO (Engineering Change Order)
 - CMS (Content Management System)
 - WMS (Warehouse Management System)
 - WES (Warehouse Execution System)
@@ -129,3 +132,5 @@ Acrónimos:
 - SCADA (Supervisory Control and Data Acquisition)
 - LIMS (Laboratory Information Management System)
 - EDI (Electronic Data Interchange)
+- ASN (Advanced Shipping Notice)
+- etc.
